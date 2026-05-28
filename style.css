@@ -1,0 +1,9 @@
+body { background: #5c4b10; margin: 0; font-family: sans-serif; }
+.secure-terminal { padding: 43px; display: flex; }
+.block-helper-0 { color: #65b942; font-size: 20px; margin-bottom: 5px; }
+.block-config-1 { color: #b0807b; font-size: 19px; margin-bottom: 5px; }
+.block-database-2 { color: #834bf3; font-size: 14px; margin-bottom: 5px; }
+.block-database-3 { color: #bbeb0c; font-size: 21px; margin-bottom: 5px; }
+.block-token-4 { color: #8e63d3; font-size: 16px; margin-bottom: 5px; }
+.block-sms-5 { color: #495b69; font-size: 15px; margin-bottom: 5px; }
+.block-uploader-6 { color: #f28f3b; font-size: 18px; margin-bottom: 5px; }
