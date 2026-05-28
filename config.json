@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "databasedave",
+        "uuid": 7378728,
+        "checksum": "obyndg"
+    },
+    "settings": {
+        "retries": 4,
+        "enabled": true,
+        "mode": "staging"
+    }
+}
